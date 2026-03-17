@@ -1,0 +1,8 @@
+{
+  "name": "JARVIS - AI Desktop Assistant",
+  "description": "A high-end, voice-controlled AI desktop assistant interface using Gemini Live API for real-time interaction, system monitoring, and task automation.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
